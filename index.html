@@ -1,14 +1,14 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<title>ToDeck — 从 Figma 到 PowerPoint</title>
-<meta name="description" content="用 ToDeck 将 Figma 设计导出为可编辑的 PowerPoint 演示文稿，或将 PPTX 导入 Figma Design。">
+<title>ToDeck — Figma to PowerPoint</title>
+<meta name="description" content="Export editable PowerPoint slides from Figma or import a PPTX into Figma Design with ToDeck.">
 <link rel="icon" href="assets/icon.png">
 <link rel="stylesheet" href="style.css">
-<script src="site.js" defer></script>
+<script src="site.js?v=en1" defer></script>
 </head>
 <body>
 <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -22,33 +22,33 @@
 <div class="wrap top">
 <a class="brand" href="#overview"><img src="assets/icon.png" width="36" height="36" alt="">ToDeck</a>
 <nav id="nav">
-<a href="#overview" data-en="Overview">概览</a>
-<a href="#features" data-en="Features">核心功能</a>
-<a href="#guide" data-en="Guide">使用指南</a>
-<a href="#support" data-en="FAQ">常见问题</a>
-<a href="privacy/index.html" class="policy" data-en="Privacy">隐私政策</a>
+<a href="#overview" data-zh="概览">Overview</a>
+<a href="#features" data-zh="核心功能">Features</a>
+<a href="#guide" data-zh="使用指南">Guide</a>
+<a href="#support" data-zh="常见问题">FAQ</a>
+<a href="privacy/index.html" class="policy" data-zh="隐私政策">Privacy</a>
 </nav>
 <div class="actions">
-<button class="locale"><svg><use href="#globe"/></svg><span lang="en" data-en="简体中文">English</span></button>
-<button id="menu" aria-controls="nav" aria-expanded="false" aria-label="菜单" data-label="Menu"><i></i><i></i></button>
+<button class="locale"><svg><use href="#globe"/></svg><span lang="zh-CN" data-zh="English">简体中文</span></button>
+<button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Menu" data-label-zh="菜单"><i></i><i></i></button>
 </div>
 </div>
 </header>
 <main>
 <section class="hero" id="overview">
 <div class="copy">
-<h1><span data-en="Figma to">从 Figma 到</span> <em>PowerPoint</em></h1>
-<p><span data-en="Export editable slides from Figma.">一键导出可编辑的 PPT，</span><span data-en=" Keep text, vectors and layers separate.">保留文字、矢量与独立图层。</span></p>
+<h1><span data-zh="从 Figma 到">Figma to</span> <em>PowerPoint</em></h1>
+<p><span data-zh="一键导出可编辑的 PPT，">Export editable slides from Figma.</span><span data-zh="保留文字、矢量与独立图层。"> Keep text, vectors and layers separate.</span></p>
 <div class="hero-actions">
-<button class="primary" data-film><svg><use href="#play"/></svg><span data-en="Watch the film">观看宣传片</span></button>
-<a href="#features" class="link"><span data-en="Explore features">探索功能</span><svg><use href="#down"/></svg></a>
+<button class="primary" data-film><svg><use href="#play"/></svg><span data-zh="观看宣传片">Watch the film</span></button>
+<a href="#features" class="link"><span data-zh="探索功能">Explore features</span><svg><use href="#down"/></svg></a>
 </div>
 </div>
 <div class="showcase">
 <div class="aura" aria-hidden="true"></div>
 <svg class="waves" viewBox="0 0 1600 660" preserveAspectRatio="none" aria-hidden="true"></svg>
 <div class="device">
-<button class="window" data-zoom aria-label="放大查看 ToDeck 预览界面" data-label="Enlarge ToDeck preview">
+<button class="window" data-zoom aria-label="Enlarge ToDeck preview" data-label-zh="放大查看 ToDeck 预览界面">
 <span class="window-bar"><i></i><i></i><i></i><strong>ToDeck</strong></span>
 <img src="assets/preview.png" fetchpriority="high" width="1920" height="1080" alt="ToDeck · Orbit">
 <span class="expand"><svg><use href="#expand"/></svg></span>
@@ -60,26 +60,26 @@
 </section>
 
 <section id="features" class="wrap block">
-<div class="kicker" data-en="Features">核心功能</div>
-<h2 data-en="Keep designing after export.">导出之后，依然能改。</h2>
+<div class="kicker" data-zh="核心功能">Features</div>
+<h2 data-zh="导出之后，依然能改。">Keep designing after export.</h2>
 <div class="demo">
 <div class="tabs">
 <div class="topic active">
-<button aria-expanded="true" aria-controls="layers-info" data-example="layers"><span data-en="Edit layer by layer">逐层编辑</span><svg><use href="#down"/></svg></button>
-<p id="layers-info" data-en="Edit text and recolor supported vectors in PowerPoint. ToDeck preserves compatible text gradients, strokes and shadows.">在 PowerPoint 里直接改文字、给矢量图标换色。受支持的渐变文字、描边和投影也会随文字保留。</p>
+<button aria-expanded="true" aria-controls="layers-info" data-example="layers"><span data-zh="逐层编辑">Edit layer by layer</span><svg><use href="#down"/></svg></button>
+<p id="layers-info" data-zh="在 PowerPoint 里直接改文字、给矢量图标换色。受支持的渐变文字、描边和投影也会随文字保留。">Edit text and recolor supported vectors in PowerPoint. ToDeck preserves compatible text gradients, strokes and shadows.</p>
 </div>
 <div class="topic">
-<button aria-expanded="false" aria-controls="batch-info" data-example="batch"><span data-en="Export a whole deck">批量导出</span><svg><use href="#down"/></svg></button>
-<p id="batch-info" hidden data-en="Drag frames into order and check fonts before exporting. Choose PPTX, POTX, PDF, PNG or JPG. Slides with different aspect ratios go into separate PowerPoint files.">拖动画板排序，检查字体和样式风险，再导出 PPTX、POTX、PDF、PNG 或 JPG。生成 PowerPoint 文件时，不同比例会自动分开保存。</p>
+<button aria-expanded="false" aria-controls="batch-info" data-example="batch"><span data-zh="批量导出">Export a whole deck</span><svg><use href="#down"/></svg></button>
+<p id="batch-info" hidden data-zh="拖动画板排序，检查字体和样式风险，再导出 PPTX、POTX、PDF、PNG 或 JPG。生成 PowerPoint 文件时，不同比例会自动分开保存。">Drag frames into order and check fonts before exporting. Choose PPTX, POTX, PDF, PNG or JPG. Slides with different aspect ratios go into separate PowerPoint files.</p>
 </div>
 <div class="topic">
-<button aria-expanded="false" aria-controls="import-info" data-example="import"><span data-en="Bring PPTX into Figma">导入 PPTX</span><svg><use href="#down"/></svg></button>
-<p id="import-info" hidden data-en="Open a PPTX in Figma Design and choose font substitutions. Supported text, images, shapes and tables come back as individual layers.">在 Figma Design 中选择 PPTX，按需替换缺失字体。支持的文字、图片、形状和表格会成为可以继续调整的图层。</p>
+<button aria-expanded="false" aria-controls="import-info" data-example="import"><span data-zh="导入 PPTX">Bring PPTX into Figma</span><svg><use href="#down"/></svg></button>
+<p id="import-info" hidden data-zh="在 Figma Design 中选择 PPTX，按需替换缺失字体。支持的文字、图片、形状和表格会成为可以继续调整的图层。">Open a PPTX in Figma Design and choose font substitutions. Supported text, images, shapes and tables come back as individual layers.</p>
 </div>
 </div>
 <div class="example">
-<video id="snippet" muted playsinline preload="none" aria-label="功能演示" data-label="Feature demonstration"></video>
-<button class="round replay" aria-label="播放演示" data-label="Play demonstration">
+<video id="snippet" muted playsinline preload="none" aria-label="Feature demonstration" data-label-zh="功能演示"></video>
+<button class="round replay" aria-label="Play demonstration" data-label-zh="播放演示">
 <svg viewBox="0 0 24 24" class="pause"><path d="M9 6v12m6-12v12" stroke-width="3"/></svg>
 <svg class="start"><use href="#play"/></svg>
 </button>
@@ -89,30 +89,30 @@
 
 <section class="guide" id="guide">
 <div class="wrap block">
-<div class="kicker" data-en="Quick start">使用指南</div>
-<h2 data-en="Your first deck in three steps.">三步，完成第一次导出。</h2>
+<div class="kicker" data-zh="使用指南">Quick start</div>
+<h2 data-zh="三步，完成第一次导出。">Your first deck in three steps.</h2>
 <div class="steps">
-<article><div class="number">01</div><h3 data-en="Select your frames">选中画板</h3><p data-en="Select frames, components or instances in Figma Design, or slides in Figma Slides. Open ToDeck to preview your selection.">在 Figma Design 中选择画板、组件或实例，也可以在 Figma Slides 中选择幻灯片。打开 ToDeck 预览。</p></article>
-<article><div class="number">02</div><h3 data-en="Review your slides">检查页面</h3><p data-en="Drag thumbnails to reorder slides. Select a layer to locate it, then choose Export PPTX to see formats and preflight checks.">拖动缩略图调整顺序，点击图层定位内容。选择右下角「导出 PPTX」，查看可用格式和导出前检查。</p></article>
-<article><div class="number">03</div><h3 data-en="Export and save">导出并保存</h3><p data-en="Choose your format and options. For editable PowerPoint text, keep Editable text on. Export, save the files and review the report.">选择格式和设置。要在 PPT 中修改文字，请保持「可编辑文字」开启。完成导出后，保存文件并查看报告。</p></article>
+<article><div class="number">01</div><h3 data-zh="选中画板">Select your frames</h3><p data-zh="在 Figma Design 中选择画板、组件或实例，也可以在 Figma Slides 中选择幻灯片。打开 ToDeck 预览。">Select frames, components or instances in Figma Design, or slides in Figma Slides. Open ToDeck to preview your selection.</p></article>
+<article><div class="number">02</div><h3 data-zh="检查页面">Review your slides</h3><p data-zh="拖动缩略图调整顺序，点击图层定位内容。选择右下角「导出 PPTX」，查看可用格式和导出前检查。">Drag thumbnails to reorder slides. Select a layer to locate it, then choose Export PPTX to see formats and preflight checks.</p></article>
+<article><div class="number">03</div><h3 data-zh="导出并保存">Export and save</h3><p data-zh="选择格式和设置。要在 PPT 中修改文字，请保持「可编辑文字」开启。完成导出后，保存文件并查看报告。">Choose your format and options. For editable PowerPoint text, keep Editable text on. Export, save the files and review the report.</p></article>
 </div>
-<button class="link" data-film><svg><use href="#play"/></svg><span data-en="Watch the 60-second walkthrough">观看 60 秒演示</span></button>
+<button class="link" data-film><svg><use href="#play"/></svg><span data-zh="观看 60 秒演示">Watch the 60-second walkthrough</span></button>
 </div>
 </section>
 
 <section class="wrap block faq" id="support">
-<div><div class="kicker" data-en="Support">支持</div><h2 data-en="Questions, answered.">常见问题</h2></div>
+<div><div class="kicker" data-zh="支持">Support</div><h2 data-zh="常见问题">Questions, answered.</h2></div>
 <div class="questions">
-<details><summary data-en="Does ToDeck upload my files?">我的文件会被上传吗？</summary>
-<p data-en="ToDeck processes your selection and imported files locally in the plugin. It does not upload them to a developer or third-party server. Figma’s own document sync settings still apply.">ToDeck 在插件内本地处理选区和导入文件，不会把它们上传到开发者或第三方服务器。Figma 自身的文档同步仍遵循你的设置。</p><a class="link policy" href="privacy/index.html" data-en="Read the privacy policy">查看隐私政策</a></details>
-<details><summary data-en="Will every layer be editable?">导出后所有图层都能编辑吗？</summary>
-<p data-en="Supported text and simple vectors stay editable. Complex masks, effects and some groups may be approximated or rendered as images. Check the export report for details.">支持的文字和简单矢量可以继续编辑。复杂蒙版、特效或部分组合可能采用近似样式，或合并为图片。具体处理结果可查看导出报告。</p></details>
-<details><summary data-en="Why does the font look different in PowerPoint?">为什么 PowerPoint 里的字体看起来不同？</summary>
-<p data-en="ToDeck preserves font names without embedding font files. Install the same fonts on the receiving computer or choose a replacement during preflight. Differences in line breaks and spacing are possible.">ToDeck 会保留字体名称，不嵌入字体文件。请在接收端安装相同字体，或在导出前选择替换字体。换行和间距可能随字体变化。</p></details>
-<details><summary data-en="How are different slide sizes handled?">不同比例的画板可以一起导出吗？</summary>
-<p data-en="Yes. PPTX and POTX files are grouped by aspect ratio. PDF keeps different page sizes together. Multiple PNG or JPG files are numbered and saved in a ZIP.">可以。PPTX 和 POTX 会按比例分文件，同一组内保留列表顺序。PDF 可以包含多种页面尺寸。多张 PNG 或 JPG 会按序号打包为 ZIP。</p></details>
-<details><summary data-en="How do I import a PowerPoint file?">怎样把 PPT 导入 Figma？</summary>
-<p data-en="In Figma Design, choose Import at the bottom left of ToDeck. Select a .pptx file, review the fonts and confirm. The plugin creates new frames on the current page. Chart and SmartArt import is limited.">在 Figma Design 中打开 ToDeck，点击左下角「导入 PPT」，选择 .pptx 文件。检查字体后确认导入，插件会在当前页创建画板。图表和 SmartArt 的导入支持有限。</p></details>
+<details><summary data-zh="我的文件会被上传吗？">Does ToDeck upload my files?</summary>
+<p data-zh="ToDeck 在插件内本地处理选区和导入文件，不会把它们上传到开发者或第三方服务器。Figma 自身的文档同步仍遵循你的设置。">ToDeck processes your selection and imported files locally in the plugin. It does not upload them to a developer or third-party server. Figma’s own document sync settings still apply.</p><a class="link policy" href="privacy/index.html" data-zh="查看隐私政策">Read the privacy policy</a></details>
+<details><summary data-zh="导出后所有图层都能编辑吗？">Will every layer be editable?</summary>
+<p data-zh="支持的文字和简单矢量可以继续编辑。复杂蒙版、特效或部分组合可能采用近似样式，或合并为图片。具体处理结果可查看导出报告。">Supported text and simple vectors stay editable. Complex masks, effects and some groups may be approximated or rendered as images. Check the export report for details.</p></details>
+<details><summary data-zh="为什么 PowerPoint 里的字体看起来不同？">Why does the font look different in PowerPoint?</summary>
+<p data-zh="ToDeck 会保留字体名称，不嵌入字体文件。请在接收端安装相同字体，或在导出前选择替换字体。换行和间距可能随字体变化。">ToDeck preserves font names without embedding font files. Install the same fonts on the receiving computer or choose a replacement during preflight. Differences in line breaks and spacing are possible.</p></details>
+<details><summary data-zh="不同比例的画板可以一起导出吗？">How are different slide sizes handled?</summary>
+<p data-zh="可以。PPTX 和 POTX 会按比例分文件，同一组内保留列表顺序。PDF 可以包含多种页面尺寸。多张 PNG 或 JPG 会按序号打包为 ZIP。">Yes. PPTX and POTX files are grouped by aspect ratio. PDF keeps different page sizes together. Multiple PNG or JPG files are numbered and saved in a ZIP.</p></details>
+<details><summary data-zh="怎样把 PPT 导入 Figma？">How do I import a PowerPoint file?</summary>
+<p data-zh="在 Figma Design 中打开 ToDeck，点击左下角「导入 PPT」，选择 .pptx 文件。检查字体后确认导入，插件会在当前页创建画板。图表和 SmartArt 的导入支持有限。">In Figma Design, choose Import at the bottom left of ToDeck. Select a .pptx file, review the fonts and confirm. The plugin creates new frames on the current page. Chart and SmartArt import is limited.</p></details>
 </div>
 </section>
 </main>
@@ -120,27 +120,27 @@
 <div class="wrap bottom">
 <a class="brand" href="#overview"><img src="assets/icon.png" width="28" height="28" alt="">ToDeck</a>
 <span>v0.8.2</span>
-<button id="release" data-en="Release notes">版本更新</button>
-<a href="privacy/index.html" class="policy" data-en="Privacy policy">隐私政策</a>
-<a href="assets/THIRD_PARTY_NOTICES.txt" data-en="Credits">版权说明</a>
+<button id="release" data-zh="版本更新">Release notes</button>
+<a href="privacy/index.html" class="policy" data-zh="隐私政策">Privacy policy</a>
+<a href="assets/THIRD_PARTY_NOTICES.txt" data-zh="版权说明">Credits</a>
 </div>
 </footer>
-<dialog id="film" aria-label="ToDeck 宣传片" data-label="ToDeck film">
-<button class="round close" aria-label="关闭" data-label="Close"><svg><use href="#close"/></svg></button>
+<dialog id="film" aria-label="ToDeck film" data-label-zh="ToDeck 宣传片">
+<button class="round close" aria-label="Close" data-label-zh="关闭"><svg><use href="#close"/></svg></button>
 <video id="movie" controls playsinline preload="none"></video>
 </dialog>
 <dialog id="zoom" aria-label="ToDeck">
-<button class="round close" aria-label="关闭" data-label="Close"><svg><use href="#close"/></svg></button>
+<button class="round close" aria-label="Close" data-label-zh="关闭"><svg><use href="#close"/></svg></button>
 <img src="assets/preview.png" width="1920" height="1080" alt="ToDeck · Orbit">
 </dialog>
-<dialog id="notes" aria-label="版本更新" data-label="Release notes">
-<button class="round close" aria-label="关闭" data-label="Close"><svg><use href="#close"/></svg></button>
+<dialog id="notes" aria-label="Release notes" data-label-zh="版本更新">
+<button class="round close" aria-label="Close" data-label-zh="关闭"><svg><use href="#close"/></svg></button>
 <img src="assets/logo.png" width="66" height="66" alt="" loading="lazy">
 <h2>ToDeck v0.8.2</h2>
-<h3 data-en="Free at launch">首发免费</h3>
-<p data-en="Preview, reorder and export slides from Figma Design and Figma Slides in five formats. Import PPTX files in Figma Design.">支持在 Figma Design 和 Figma Slides 中预览、排序和导出五种格式，也可以在 Figma Design 中导入 PPTX。</p>
-<p data-en="The window remembers manual resizing and refits your preview when you switch panels. Check fonts before export and track progress below the preview.">窗口记住上次手动调整的大小，切换面板时预览自动适应。导出前可检查字体，导出时可在预览下方查看进度。</p>
-<p data-en="Choose from ten interface languages, including Japanese and Arabic. Some technical messages remain in English or Chinese.">插件支持中、英、日、法、德、西、土、俄、乌兹别克语和阿拉伯语。部分技术诊断仍使用中文或英文。</p>
+<h3 data-zh="首发免费">Free at launch</h3>
+<p data-zh="支持在 Figma Design 和 Figma Slides 中预览、排序和导出五种格式，也可以在 Figma Design 中导入 PPTX。">Preview, reorder and export slides from Figma Design and Figma Slides in five formats. Import PPTX files in Figma Design.</p>
+<p data-zh="窗口记住上次手动调整的大小，切换面板时预览自动适应。导出前可检查字体，导出时可在预览下方查看进度。">The window remembers manual resizing and refits your preview when you switch panels. Check fonts before export and track progress below the preview.</p>
+<p data-zh="插件支持中、英、日、法、德、西、土、俄、乌兹别克语和阿拉伯语。部分技术诊断仍使用中文或英文。">Choose from ten interface languages, including Japanese and Arabic. Some technical messages remain in English or Chinese.</p>
 </dialog>
 </body>
 </html>

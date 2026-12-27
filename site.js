@@ -2,10 +2,10 @@
 const one = s => document.querySelector(s);
 const all = s => [...document.querySelectorAll(s)];
 const isPolicy = !!one('.legal');
-let lang = new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'zh';
+let lang = new URLSearchParams(location.search).get('lang') === 'zh' ? 'zh' : 'en';
 const menu = one('#menu');
-const text = all('[data-en]').map(el => [el,el.textContent]);
-const labels = all('[data-label]').map(el => [el,el.getAttribute('aria-label')]);
+const text = all('[data-zh]').map(el => [el,el.textContent]);
+const labels = all('[data-label-zh]').map(el => [el,el.getAttribute('aria-label')]);
 const film = one('#film');
 const movie = one('#movie');
 const sample = one('#snippet');
@@ -25,13 +25,13 @@ function translate() {
   document.title = isPolicy
     ? (english ? 'Privacy Policy — ToDeck' : '隐私政策 — ToDeck')
     : (english ? 'ToDeck — Figma to PowerPoint' : 'ToDeck — 从 Figma 到 PowerPoint');
-  for (const [el,zh] of text) el.textContent = english ? el.dataset.en : zh;
-  for (const [el,zh] of labels) el.setAttribute('aria-label',english ? el.dataset.label : zh);
+  for (const [el,en] of text) el.textContent = english ? en : el.dataset.zh;
+  for (const [el,en] of labels) el.setAttribute('aria-label',english ? en : el.dataset.labelZh);
   one('.locale span').lang = english ? 'zh-CN' : 'en';
   all('[data-language]').forEach(el => el.hidden = el.dataset.language !== lang);
   all('.policy,.home').forEach(a => {
     const path = a.classList.contains('home') ? '../index.html' : 'privacy/index.html';
-    a.href = path + (english ? '?lang=en' : '') + a.hash;
+    a.href = path + (english ? '' : '?lang=zh') + a.hash;
   });
   if (!isPolicy) {
     one('meta[name=description]').content = english
@@ -45,7 +45,7 @@ one('.locale').addEventListener('click',()=>{
   closeMenu();
   lang = lang === 'zh' ? 'en' : 'zh';
   const url = new URL(location.href);
-  if (lang === 'en') url.searchParams.set('lang','en');
+  if (lang === 'zh') url.searchParams.set('lang','zh');
   else url.searchParams.delete('lang');
   try { history.replaceState(null,'',url); } catch { location.assign(url); return; }
   translate();
