@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+<defs>
+<linearGradient id="red" x1=".25" x2=".68" y2="1"><stop stop-color="#ff9c62"/><stop offset=".42" stop-color="#ff652d"/><stop offset="1" stop-color="#e0320d"/></linearGradient>
+<linearGradient id="edge" x2=".2" y2="1"><stop stop-color="#fff4cf"/><stop offset=".44" stop-color="#ffb783"/><stop offset="1" stop-color="#ee4818"/></linearGradient>
+<linearGradient id="pie" x2="1" y2="1"><stop stop-color="#ffd9a8"/><stop offset="1" stop-color="#ffb073"/></linearGradient>
+<linearGradient id="front" x2=".45" y2="1"><stop stop-color="#ff7543"/><stop offset=".55" stop-color="#f24117"/><stop offset="1" stop-color="#c4280d"/></linearGradient>
+<linearGradient id="border" x2=".3" y2="1"><stop stop-color="#ffe4c2"/><stop offset="1" stop-color="#f6501c"/></linearGradient>
+<filter id="shadow" x="-50%" y="-50%" width="200%" height="220%"><feDropShadow dx="1" dy="5" stdDeviation="5" flood-color="#7e1b02" flood-opacity=".45"/></filter>
+<path id="tile" d="M90 4C131 4 150 4 163 17S176 49 176 90 176 150 163 163 131 176 90 176 30 176 17 163 4 131 4 90 4 30 17 17 49 4 90 4Z"/>
+</defs>
+<use href="#tile" transform="translate(2,3)" fill="#cd350b"/>
+<use href="#tile" fill="url(#red)" stroke="url(#edge)" stroke-width="2"/>
+<g filter="url(#shadow)">
+ <circle cx="99" cy="89" r="54" fill="#ff764f"/>
+ <path d="M45 89a54 54 0 0 1 54-54v54Z" fill="url(#pie)"/>
+ <path d="M45 89a54 54 0 0 0 108 0Z" fill="#da3615"/>
+ <circle cx="99" cy="89" r="54" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+</g>
+<g filter="url(#shadow)">
+ <rect x="26" y="53" width="74" height="74" rx="12" fill="url(#front)" stroke="url(#border)" stroke-width="1.4"/>
+ <path d="M49 112V68h17c21 0 21 30 0 30h-7v14Zm10-22h6c9 0 9-14 0-14h-6Z" fill-rule="evenodd" fill="white"/>
+</g>
+</svg>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐私政策 — ToDeck</title>
+<link rel="icon" href="../assets/icon.png">
+<link rel="stylesheet" href="../style.css">
+<script src="../site.js" defer></script>
+</head>
+<body>
+<header>
+<div class="wrap top">
+<a class="home brand" href="../index.html"><img src="../assets/icon.png" width="36" height="36" alt="">ToDeck</a>
+<button class="locale"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M2.5 12h19"/></svg><span lang="en" data-en="简体中文">English</span></button>
+</div>
+</header>
+<main class="legal">
+<h1 data-en="Privacy policy">隐私政策</h1>
+<p class="version" data-en="ToDeck v0.8.2 · Draft">ToDeck v0.8.2 · 草稿</p>
+<article data-language="zh">
+<h2>插件读取哪些内容</h2>
+<p>ToDeck 在 Figma Design 和 Figma Slides 的插件环境内处理所选设计内容。预览、检查和导出会读取当前选区及相关图层，包括名称、标识、位置、尺寸、文字、字体、样式、图片、矢量、链接、备注和相关插件数据。为确定图层顺序和渲染范围，也可能读取相关祖先及同级图层信息。</p>
+<p>点击列表中的画板可移动 Figma 视口。指定的隐藏图层也可能用于读取演讲者备注或图表数据。</p>
+<h2>导入文件与临时节点</h2>
+<p>在 Figma Design 主动选择本地 PPTX 后，插件解析文件内容、内嵌资源和字体信息。确认导入后，插件会在当前页创建画板和图层，并将来源备注保存在新建画板的插件数据中。某些渲染操作会创建临时副本或辅助节点，并在相应处理路径结束时清理。</p>
+<h2>网络访问</h2>
+<p>插件清单的网络访问设置为 <code>none</code>。插件自身不向开发者或第三方服务器上传设计内容、PPTX、预览、字体信息、设置或导出文件。没有插件账户、分析追踪或自动错误上报。支持的链接会写入导出文件，插件不会自动访问链接。Figma 的文档存储与同步遵循 Figma 自身的政策和用户设置。</p>
+<h2>本地存储与文件管理</h2>
+<ul>
+<li>语言、默认画质、排序偏好和上次手动调整的窗口宽高由 Figma 的 <code>clientStorage</code> 保存。</li>
+<li>预览、当前字体映射、备注编辑覆盖、导入解析结果和导出报告在当前操作或插件会话内处理。导入产生的图层及来源备注作为 Figma 文档内容保存。</li>
+<li>用户点击保存后，下载文件由用户管理。报告可能包含画板和图层名称及节点标识。请使用脱敏样例反馈问题。</li>
+</ul>
+<h2>访问本网站</h2>
+<p>本站不使用广告或分析脚本。切换语言时，页面会把语言选择写入当前网址。图片和影片随网站一起提供，无需登录或使用第三方播放器。</p>
+</article>
+<article data-language="en" hidden>
+<h2>What the plugin reads</h2>
+<p>ToDeck processes selected design content in the Figma Design and Figma Slides plugin environment. Preview, inspection and export may read selected nodes and relevant layers, including names, identifiers, positions, dimensions, text, fonts, styles, images, vectors, links, notes and relevant plugin data. Related ancestors and siblings may be read to determine stacking order and rendering bounds.</p>
+<p>Selecting a frame in the list can move the Figma viewport. The plugin may also read designated hidden layers for speaker notes or chart data.</p>
+<h2>Imports and temporary nodes</h2>
+<p>When you select a local PPTX for import in Figma Design, the plugin reads its content, embedded resources and font information. After you confirm the import, it creates frames and layers on the current page and stores imported notes in plugin data on the new frames. Some rendering paths create temporary copies or helper nodes, which are cleaned up when the corresponding operation finishes or exits.</p>
+<h2>Network access</h2>
+<p>The manifest declares no external network access (<code>none</code>). The plugin does not upload your design content, PPTX files, previews, font information, settings or exports to the developer or third-party servers. It has no plugin accounts, analytics or automated error reporting. Supported links are written into exported files without being opened by the plugin. Document storage and sync by Figma follow Figma&#x27;s own policies and your settings.</p>
+<h2>Storage and files</h2>
+<ul>
+<li>Interface language, default image quality, sorting preferences and the last manually set window dimensions are saved in Figma&#x27;s <code>clientStorage</code>.</li>
+<li>Previews, current font mappings, session note overrides, parsed import data and export reports are processed during the operation or session. Imported layers and source notes are saved as Figma document content.</li>
+<li>Downloaded files are under your control. Reports may contain board or layer names and node IDs. Use redacted samples when requesting support.</li>
+</ul>
+<h2>Visiting this site</h2>
+<p>This site uses no advertising or analytics scripts. Switching languages updates the current URL. Images and videos are served with the site, without sign-in or third-party video players.</p>
+</article>
+<!-- Publisher, effective date and support contact to be supplied before publication. -->
+<a class="home" href="../index.html" data-en="← Back to ToDeck">← 返回 ToDeck 首页</a>
+</main>
+</body>
+</html>

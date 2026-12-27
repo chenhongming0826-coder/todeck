@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+<defs>
+ <linearGradient id="base" x2=".65" y2="1"><stop stop-color="#67686d"/><stop offset=".26" stop-color="#313236"/><stop offset=".72" stop-color="#17181b"/><stop offset="1" stop-color="#08090b"/></linearGradient>
+ <linearGradient id="rim" x2=".4" y2="1"><stop stop-color="#fff"/><stop offset=".25" stop-color="#888"/><stop offset=".73" stop-color="#1c2027"/><stop offset="1" stop-color="#696c74"/></linearGradient>
+ <linearGradient id="shine" x2=".4" y2="1"><stop stop-color="white" stop-opacity=".42"/><stop offset=".48" stop-color="white" stop-opacity="0"/><stop offset="1" stop-opacity=".15"/></linearGradient>
+ <filter id="shade" x="-40%" y="-40%" width="180%" height="200%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-opacity=".5"/></filter>
+ <path id="tile" d="M90 4C131 4 150 4 163 17S176 49 176 90 176 150 163 163 131 176 90 176 30 176 17 163 4 131 4 90 4 30 17 17 49 4 90 4Z"/>
+ <path id="red" d="M90 32v38H71a19 19 0 1 1 0-38Z"/>
+ <path id="green" d="M90 108v19a19 19 0 1 1-19-19Z"/>
+</defs>
+<use href="#tile" transform="translate(-2,3)" fill="#101119"/>
+<use href="#tile" fill="url(#base)" stroke="url(#rim)" stroke-width="2"/>
+<g filter="url(#shade)" stroke-width=".6" stroke-opacity=".45" stroke="white">
+ <use href="#red" fill="#ff502d"/><use href="#red" transform="translate(180) scale(-1 1)" fill="#ff8179"/>
+ <use href="#red" transform="translate(0 38)" fill="#a459ff"/><circle cx="109" cy="89" r="19" fill="#0bc6fe"/>
+ <use href="#green" fill="#14cf96"/>
+</g>
+<g fill="url(#shine)"><use href="#red"/><use href="#red" transform="translate(180) scale(-1 1)"/><use href="#red" transform="translate(0 38)"/><circle cx="109" cy="89" r="19"/><use href="#green"/></g>
+</svg>
